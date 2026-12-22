@@ -1,16 +1,22 @@
-## Hi there 👋
+# Louie Mota
 
-<!--
-**louiemota/louiemota** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Independent builder · 88 Labs**
 
-Here are some ideas to get you started:
+I build tools I actually want to use. AI agents, automation, developer utilities and experiments at the intersection of software and creative work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+88 Labs is my personal laboratory: a place to build, test ideas and share what I learn along the way.
+
+## Selected work
+
+| Project | What it does |
+| --- | --- |
+| [**Usage Dock**](https://github.com/louiemota/usage-dock) | A native macOS overlay that tracks AI coding subscription usage, including Grok CLI. Built with SwiftUI and Python, open source under MIT. |
+| [**Zeus Uptime**](https://github.com/louiemota/zeus-uptime) | An external uptime monitor using GitHub Actions to check public service endpoints and alert on failures. |
+
+## Currently exploring
+
+- AI agents that can do useful work across real tools and workflows.
+- Multi-provider developer tooling, model evaluation and usage monitoring.
+- Generative media and creative automation.
+
+**Build real things. Test them. Share what works.**
